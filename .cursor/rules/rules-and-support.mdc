@@ -1,0 +1,32 @@
+---
+description: Rules and support pages use lookup sections and numbered rules
+globs: **/rules.md, Community/support.md
+alwaysApply: false
+---
+
+# Rules and Support Pages
+
+Use a short H1, then H2 sections a player would look up: Language, Building, Claims, Punishments, and similar.
+
+## Rule lists
+
+Turn rule titles into numbered list items with a bold lead-in.
+
+```markdown
+## Building
+
+1. **Do not block player spawns.**
+   - If a player spawn is inside your base, leave an easy and obvious path out.
+```
+
+- Keep nested location lists, grouped by map.
+- Keep the meaning of every rule. Tighten wording only where a sentence is hard to follow.
+- Put commands such as `!ticket new` in backticks. Use `!ticket new` consistently for Discord support tickets.
+
+## Support
+
+In `Community/support.md`, make the ticket steps a numbered list.
+
+## Community rules
+
+In `Community/rules.md`, keep the H1 in title case: `Community and Discord Rules`.

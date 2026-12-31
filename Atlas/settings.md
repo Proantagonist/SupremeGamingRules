@@ -1,70 +1,89 @@
+# Atlas Settings
+
+These settings apply to most of the grids, with changes noted in sections below. If a setting is not mentioned, assume the vanilla default for the game.
+
 ## General Settings
-_These settings apply to most of the grids, with changes noted in sections below. If a setting is not mentioned, then it is safe to assume it is the vanilla default for the game._
 
-**Max Ship level** - _150_ <br>
-**Engrams Points Per level** - _10_ <br>
-**XP** - _5x_ <br>
-**Taming** - _5x_ <br>
-**Harvest** - _5x_ <br>
-**Egg Hatch Speed** - _10x_ <br>
-**Baby Mature Speed** - _10x_ <br>
-**Baby Cuddle Interval** - _0.25x (To match the increased breeding speeds)_ <br>
-**Use Settlement Claims** - _True (players claim an island instead of a small area)_ <br>
-**PvE Allow Non-Ship Basing** - _True (allows other players to board your ships and platforms, otherwise they will slide around and get stuck)_ <br>
-**Disable Structure PLacement Collision** - _True_ <br>
-**Allow Unlimited Respecs** - _True_ <br>
-**Force All Structure Locking** - _True_ <br>
-**Allow Flyer Carry PvE** - _True (allows Tigers/Lions/Crab to carry)_ <br>
-**Anyone Can Imprint Baby** - _True_ <br>
-**Show Floating Damage Text** - _True_
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Max Ship Level | 150 | |
+| Engram Points Per Level | 10 | |
+| XP | 5x | |
+| Taming | 5x | |
+| Harvest | 5x | |
+| Egg Hatch Speed | 10x | |
+| Baby Mature Speed | 10x | |
+| Baby Cuddle Interval | 0.25x | To match the increased breeding speeds |
+| Use Settlement Claims | True | Players claim an island instead of a small area |
+| PvE Allow Non-Ship Basing | True | Allows other players to board your ships and platforms; otherwise they will slide around and get stuck |
+| Disable Structure Placement Collision | True | |
+| Allow Unlimited Respecs | True | |
+| Force All Structure Locking | True | |
+| Allow Flyer Carry PvE | True | Allows Tigers, Lions, and Crab to carry |
+| Anyone Can Imprint Baby | True | |
+| Show Floating Damage Text | True | |
 
----
 ## PvP Zone Settings
-_These setting only apply in grids A1, A2, A3, B1, B2, B3, C1, C2, and C3 which are designated PvP zones. Only the settings changed from above are listed._
 
-**XP** - _10x_ <br>
-**Taming** - _10x_ <br>
-**Harvest** - _10x_ <br>
-**Egg Hatch Speed** - _20x_ <br>
-**Baby Mature Speed** - _20x_ <br>
-**PvP War Timer** - _4 Hours_ <br>
-**Flotsam Quality Multipler** - _4x_ <br>
-**Treasure Gold Multiplier** - _3x_
+These settings only apply in grids A1, A2, A3, B1, B2, B3, C1, C2, and C3, which are designated PvP zones. Only the settings changed from above are listed.
 
----
+| Setting | Value | Notes |
+| --- | --- | --- |
+| XP | 10x | |
+| Taming | 10x | |
+| Harvest | 10x | |
+| Egg Hatch Speed | 20x | |
+| Baby Mature Speed | 20x | |
+| PvP War Timer | 4 Hours | |
+| Flotsam Quality Multiplier | 4x | |
+| Treasure Gold Multiplier | 3x | |
+
 ## Tame Overhaul Mod Settings
-_These settings are for the Tame Overhaul Mod active on the server. Any setting not mentioned is considered to be the mod's default._
 
-**Spawn Levels** - _1.0 (this gives the spawn levels a much more even distribution instead of the vanilla, you'll see more high level animals)_ <br>
-**Colour Mutations Enabled** - _True_<br>
-**Equip Weapon While Riding Leatherwing** - _False_<br>
-**Tame Gorgon** - _True_ <br>
-**Tame Leatherwing** - _True (they will not fly in PvP zones)_ <br>
-**Mating Interval** - _12 hours (applies to all animals)_ <br>
-**Creature Sizes** - _Adjustments to the vanilla sizing of the below animals, in percentage. If not mentioned then size is vanilla._
-> **Bear** - 80% <br>
-> **Tortugar** - 80% <br>
-> **Crocodile** - 70% <br>
-> **Elephant** - 70% <br>
-> **Giraffe** - 80% <br>
-> **Lion** - 80% <br>
-> **Olfend** - 80% <br>
-> **Ostrich** - 80% <br>
-> **Pig** - 80% <br>
-> **Razortooh** - 70% <br>
-> **Rhino** - 80% <br>
-> **Shieldhorn** - 80% <br>
-> **Scorpion** - 70% <br>
-> **Turtle** - 70%
+These settings are for the Tame Overhaul mod active on the server. Any setting not mentioned is considered to be the mod's default.
 
----
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Spawn Levels | 1.0 | Gives spawn levels a more even distribution than vanilla, so you will see more high level animals |
+| Colour Mutations Enabled | True | |
+| Equip Weapon While Riding Leatherwing | False | |
+| Tame Gorgon | True | |
+| Tame Leatherwing | True | They will not fly in PvP zones |
+| Mating Interval | 12 hours | Applies to all animals |
+
+### Creature Sizes
+
+Adjustments to the vanilla sizing of the animals below, in percentage. If a creature is not mentioned, size is vanilla.
+
+| Creature | Size |
+| --- | --- |
+| Bear | 80% |
+| Tortugar | 80% |
+| Crocodile | 70% |
+| Elephant | 70% |
+| Giraffe | 80% |
+| Lion | 80% |
+| Olfend | 80% |
+| Ostrich | 80% |
+| Pig | 80% |
+| Razortooh | 70% |
+| Rhino | 80% |
+| Shieldhorn | 80% |
+| Scorpion | 70% |
+| Turtle | 70% |
+
 ## Ship Repair Crew Mod Settings
-_These settings apply to the repair crew NPC podium you can place on ships. Settings not mentioned are considered to be the mod's default._
 
-**Gold Upkeep** - _True (you must still pay crew on your ships)_
+These settings apply to the repair crew NPC podium you can place on ships. Settings not mentioned are considered to be the mod's default.
 
----
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Gold Upkeep | True | You must still pay crew on your ships |
+
 ## Custom Shipyards Mod Settings
-_These settings apply to the Custom Shipyards you can build in game. It is recommended to use these shipyards over all others. Settings not mentioned are considered to be the mod's default._
 
-**Drydock Quality** - _True (if you dry dock your ship in a higher quality shipyard, it will unlock the max level potential of that ship to your shipyard's max quality)_
+These settings apply to the Custom Shipyards you can build in game. It is recommended to use these shipyards over all others. Settings not mentioned are considered to be the mod's default.
+
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Drydock Quality | True | If you dry dock your ship in a higher quality shipyard, it will unlock the max level potential of that ship to your shipyard's max quality |

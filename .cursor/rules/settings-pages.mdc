@@ -1,0 +1,34 @@
+---
+description: Settings pages use Setting | Value | Notes tables
+globs: **/settings.md
+alwaysApply: false
+---
+
+# Settings Pages
+
+Convert every settings dump into Markdown tables.
+
+## Outline
+
+- Keep the existing section headings as a clean H2/H3 outline.
+- Put the "if a setting is not mentioned, assume vanilla default" note once under the H1.
+- Use one separator style.
+
+## Tables
+
+Default columns: `Setting | Value | Notes`.
+
+```markdown
+| Setting | Value | Notes |
+| --- | --- | --- |
+| XP | 10x | |
+| Imprint Interval | 0.20x | 1/5 the time of vanilla |
+```
+
+- Atlas creature sizes use `Creature | Size`.
+- Ark decay timers and transfer timers use tables.
+- In `Space Engineers/settings.md`, keep cleanup rules as a numbered list. Put `!cleanup` and `!grids list` in backticks.
+
+## Images
+
+If a settings screenshot is the only source for values, transcribe those values into a table when the image can be read. If the image URL is dead, say so and keep a short note that the screenshot needs a durable host.

@@ -1,0 +1,28 @@
+---
+description: Plugin pages list each plugin with a command table
+globs: **/plugins.md
+alwaysApply: false
+---
+
+# Plugins Pages
+
+Keep plugin order as it is.
+
+## Plugin section
+
+```markdown
+## [Plugin Name](api-url)
+
+One sentence on what it does.
+
+### Commands
+
+| Command | What it does |
+| --- | --- |
+| `/points` | Shows current points. |
+```
+
+- Put example commands in a fenced code block.
+- Keep command lists in regular text or tables. Do not italicize them.
+- If a plugin has no commands, keep a short section and omit the Commands heading.
+- Fix doubled parentheses in plugin links, such as `[Structures Limit]((url))`.

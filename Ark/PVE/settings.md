@@ -1,157 +1,175 @@
-## **General Settings**
-_These settings apply to our Ark PvE Maps. If a setting is not mentioned, then it is safe to assume it is the vanilla default for the game._
+# Ark PvE Settings
 
-**Max Player Level**: _350 (450 with all ascensions, chibi, runes & explorer notes)_<br>
-**Max Wild Dino Level**: _240_<br>
-**Max Wild Tek Dino Level**: _288_<br>
-**Max Rock Drake & Wyvren Egg Level**: _304_<br>
-**Max Crystal Wyvren Egg Level**: _360_<br>
-**Max Tamed Levels**: _150_<br>
-**Gathering**: _10x_<br>
-**XP**: _10x_<br>
-**Taming**: _10x_<br>
-**Mating Interval**: _0.5x_<br>
-**Egg Hatch Speed**: _20x_<br>
-**Baby Mature Speed**: _20x_<br>
-**Imprint Interval**: _0.20x (1/5 the time of vanilla)_<br>
-**Player Food Drain:**: _0.6x_<br>
-**Player Water Drain:**: _0.6x_<br>
-**Player Health Recovery**: _2x_<br>
-**Dino Health Recovery**: _2x_<br>
-**Wild Dino Resistance**: _0.66x_<br>
-**Player Damage**: _2X_<br>
-**Player Resistance**: _0.5x_<br>
-**Resource Spawn Period**: _2x (Slower than vanilla)_<br>
-**Hardcore Mode**: _False_<br>
-**Gamma Enabled**: _True_<br>
-**Night/Day Speed**: _2x longer days, normal nights_<br>
-**Floating Damage Text**: _True_<br>
-**PVP Dino Decay**: _True_<br>
-**PVP Structure Decay**: _True_<br>
-**Max Players in Tribe**: _10_<br>
-**Spikes Damages Wild Dinos**: _True_<br>
-**Dino Turret Damage**: _4x_
+These settings apply to our Ark PvE maps. If a setting is not mentioned, assume the vanilla default for the game.
 
----
-### **Per Level Stat Multipliers**
+## General Settings
 
-**Player Weight**: _3x_<br>
-**Crafting Speed**: _2x_<br>
-**Tamed Dino Weight**: _2.5x_<br>
-**Tamed Dino Melee**: _2x_
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Max Player Level | 350 | 450 with all ascensions, chibi, runes, and explorer notes |
+| Max Wild Dino Level | 240 | |
+| Max Wild Tek Dino Level | 288 | |
+| Max Rock Drake and Wyvern Egg Level | 304 | |
+| Max Crystal Wyvern Egg Level | 360 | |
+| Max Tamed Levels | 150 | |
+| Gathering | 10x | |
+| XP | 10x | |
+| Taming | 10x | |
+| Mating Interval | 0.5x | |
+| Egg Hatch Speed | 20x | |
+| Baby Mature Speed | 20x | |
+| Imprint Interval | 0.20x | 1/5 the time of vanilla |
+| Player Food Drain | 0.6x | |
+| Player Water Drain | 0.6x | |
+| Player Health Recovery | 2x | |
+| Dino Health Recovery | 2x | |
+| Wild Dino Resistance | 0.66x | |
+| Player Damage | 2x | |
+| Player Resistance | 0.5x | |
+| Resource Spawn Period | 2x | Slower than vanilla |
+| Hardcore Mode | False | |
+| Gamma Enabled | True | |
+| Night/Day Speed | 2x longer days, normal nights | |
+| Floating Damage Text | True | |
+| PvP Dino Decay | True | |
+| PvP Structure Decay | True | |
+| Max Players in Tribe | 10 | |
+| Spikes Damages Wild Dinos | True | |
+| Dino Turret Damage | 4x | |
 
----
-### **Structure Decay Timers**
+## Per Level Stat Multipliers
 
-_Instead of using Ark’s built-in decay system, we use a plugin. This has the advantage of having the same decay time on all types of structures as well as dinos. Default decay for everyone is 17 days, donors get additional time. To see the decay time of a structure, type /DecayTime in chat while looking at the structure_
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Player Weight | 3x | |
+| Crafting Speed | 2x | |
+| Tamed Dino Weight | 2.5x | |
+| Tamed Dino Melee | 2x | |
 
-#### Decay timers
-* Default – _17 days_
-* Supporter – _20 days_
-* Donor – _25 days_
-* Backer – _30 days_
-* Patron – _35 days_
-* Benefactor - _40 days_
-* Gold Benefactor - _45 days_
-* Platinum Benefactor - _50 days_
+## Structure Decay Timers
 
-#### The following structures are excluded from fast decay:
-* Oil pump
-* Tek oil pump
-* Gas collector
-* Tek gas collector
-* Tree sap tap
-* Tek tree sap tap
+Instead of using Ark's built-in decay system, we use a plugin. This gives the same decay time on all types of structures as well as dinos. Default decay for everyone is 17 days. Donors get additional time. To see the decay time of a structure, type `/DecayTime` in chat while looking at the structure.
 
----
-### **Transfer/Upload/Download Settings**
+### Decay Timers
 
-_These timers are time to uploaded entity expiration. After the timer ends, entities will be destroyed unless removed from the terminal._
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Default | 17 days | |
+| Supporter | 20 days | |
+| Donor | 25 days | |
+| Backer | 30 days | |
+| Patron | 35 days | |
+| Benefactor | 40 days | |
+| Gold Benefactor | 45 days | |
+| Platinum Benefactor | 50 days | |
 
-  - **Dino Timer**: _12 hours_
-  - **Item Timer**: _2 hours_
-  - **Character Timer**: _24 hours_
-  - **Transfer Cooldown**: _None_
+### Structures Excluded from Fast Decay
 
-  ---
-## **Anti-radiation Tek Armour Mod Settings**
-_These settings are for the anti-radiation tek armour mod that increases usability of Tek. Settings not mentioned are considered to be the mod's default._
+- Oil pump
+- Tek oil pump
+- Gas collector
+- Tek gas collector
+- Tree sap tap
+- Tek tree sap tap
 
-**Hazard Durability Lost Per Second** - _0.005_<br>
-**Tek Durability Lost PEr Second** - _0.001_<br>
-**Disable Tek HUD** - _True_<br>
-**Disable Hazard HUD** - _True_
+## Transfer, Upload, and Download Settings
 
----
-## **Ark Automated v3.0 Mod Settings**
-_These are for the Automated Ark mod and it's functions. Settings not mentioned are considered to be the mod's default._
+These timers are time to uploaded entity expiration. After the timer ends, entities will be destroyed unless removed from the terminal.
 
-**Kibble Imprint Percentage** - _10_<br>
-**Kibble Growth Speed** - _1_<br>
-**Disable Grinding Ingots** - _True_
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Dino Timer | 12 hours | Uploaded entity expiration |
+| Item Timer | 2 hours | Uploaded entity expiration |
+| Character Timer | 24 hours | Uploaded entity expiration |
+| Transfer Cooldown | None | |
 
----
-## **Awesome Spyglass Mod Settings**
-_These settings are for the Awesome Spyglass. Settings not mentioned are considered to be the mod's default._
+## Anti-radiation Tek Armour Mod Settings
 
-**Allow Outline** - _False_<br>
-**Allow Crate Targeting** - _False_
+These settings are for the anti-radiation Tek armour mod that increases usability of Tek. Settings not mentioned are considered to be the mod's default.
 
----
-## **Classic Flyers Mod Settings**
-_These settings are for MOST flyers in-game, however not all flyers fall under the mod. Settings not mentioned are considered to be the mod's default._
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Hazard Durability Lost Per Second | 0.005 | |
+| Tek Durability Lost Per Second | 0.001 | |
+| Disable Tek HUD | True | |
+| Disable Hazard HUD | True | |
 
-**Wild Phoenix Always Visible** - _True_<br>
-**Allow Diving Pelas** - _True_<br>
-**Allow Wyvern Breeding** - _True_<br>
-**Allow Rock Drake BReeding** - _True_
+## Ark Automated v3.0 Mod Settings
 
----
+These are for the Automated Ark mod and its functions. Settings not mentioned are considered to be the mod's default.
+
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Kibble Imprint Percentage | 10 | |
+| Kibble Growth Speed | 1 | |
+| Disable Grinding Ingots | True | |
+
+## Awesome Spyglass Mod Settings
+
+These settings are for the Awesome Spyglass. Settings not mentioned are considered to be the mod's default.
+
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Allow Outline | False | |
+| Allow Crate Targeting | False | |
+
+## Classic Flyers Mod Settings
+
+These settings are for most flyers in-game. Not all flyers fall under the mod. Settings not mentioned are considered to be the mod's default.
+
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Wild Phoenix Always Visible | True | |
+| Allow Diving Pelas | True | |
+| Allow Wyvern Breeding | True | |
+| Allow Rock Drake Breeding | True | |
+
 ## Dino Storage v2 Mod Settings
-_These settings are for the Dino Storage mod used to store tames in your terminal. Settings not mentioned are considered to be the mod's default._
 
-**Keep Ally Looking Status** - _True_<br>
-**Keep Enable MAting Status** - _True_<br>
-**Keep Ignore Whistle Status** - _True_<br>
-**Loot Bag Life Span** - _30 min_<br>
-**No Cave Release** - _True_<br>
-**Require Ownership** - _True_<br>
-**Require Tribe Ranks** - _True_<br>
-**Terminal Proximity Limit** - _1_<br>
-**Enable All Generation** - _True_<br>
-**Enable Fertilised Egg Collection** - _True_<br>
-**Enable Fruit Seeding** - _True_<br>
-**Enable Incubation** - _True_<br>
-**Enable Poop Conversion** - _True_<br>
-**Incubation Multiplier** - _2x_<br>
-**Unlock Tribute Terminal** - _True_<br>
-**Vault Terminal** - _True_<br>
-**Prevent Soul Trap Equip While Riding** - _True_<br>
-**Prevent Soul Gun Equip While Riding** - _True_<br>
-**Lock Imprinter** - _True_<br>
-**Remove All Buffs** - _True (Ensures you do not release a dino on fire or poisoned on your base)_<br>
-**Ignore Enemy Structures** - _True_<br>
-**Terminal Check Interval** - _1800_<br>
-**Terminal Slots** - _150_
+These settings are for the Dino Storage mod used to store tames in your terminal. Settings not mentioned are considered to be the mod's default.
 
----
-## **Structures Plus Mod Settings**
-_These settings are for the structures plus building mod. Settings not mentioned are considered to be the mod's default._
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Keep Ally Looking Status | True | |
+| Keep Enable Mating Status | True | |
+| Keep Ignore Whistle Status | True | |
+| Loot Bag Life Span | 30 min | |
+| No Cave Release | True | |
+| Require Ownership | True | |
+| Require Tribe Ranks | True | |
+| Terminal Proximity Limit | 1 | |
+| Enable All Generation | True | |
+| Enable Fertilised Egg Collection | True | |
+| Enable Fruit Seeding | True | |
+| Enable Incubation | True | |
+| Enable Poop Conversion | True | |
+| Incubation Multiplier | 2x | |
+| Unlock Tribute Terminal | True | |
+| Vault Terminal | True | |
+| Prevent Soul Trap Equip While Riding | True | |
+| Prevent Soul Gun Equip While Riding | True | |
+| Lock Imprinter | True | |
+| Remove All Buffs | True | Ensures you do not release a dino on fire or poisoned on your base |
+| Ignore Enemy Structures | True | |
+| Terminal Check Interval | 1800 | |
+| Terminal Slots | 150 | |
 
-**Grinder Return Percentage**: _75%_<br>
-**Grinder Capacity**: _1,000_<br>
-**Elevator Weight Multiplier**: _20x_<br>
-**Elevator Speed**: _500_<br>
-**Hatchery Capacity**: _1,000_
+## Structures Plus Mod Settings
 
----
+These settings are for the Structures Plus building mod. Settings not mentioned are considered to be the mod's default.
 
+| Setting | Value | Notes |
+| --- | --- | --- |
+| Grinder Return Percentage | 75% | |
+| Grinder Capacity | 1,000 | |
+| Elevator Weight Multiplier | 20x | |
+| Elevator Speed | 500 | |
+| Hatchery Capacity | 1,000 | |
 
+## Ark Smart Breeding App Settings
 
-### **Ark Smart Breeding App Settings**
+For those serious about breeding, [Ark Smart Breeding](https://github.com/cadon/ARKStatsExtractor) is a tool to keep track of dino generations and get the best out of your breeders. Supreme Ark also runs bi-weekly Breeding Bonanza weekends where breeding settings are ramped up to 3x the normal Supreme Ark breeding rates noted above.
 
-For those serious about their breeding game, [Ark Smart Breeding](https://github.com/cadon/ARKStatsExtractor) is a great tool to keep track of your dino generations and get the best out of your breeders. In addition, Supreme Ark runs bi-weekly Breeding Bonanza weekends where breeding settings are ramped up to 3x the normal Supreme Ark breeding rates noted above. The settings to use for the app on your end (both normal and Breeding Bonanza) are as follow:
+The Discord screenshot that previously listed the app settings for normal play and Breeding Bonanza is no longer available (the image URL returns 404). Those values need a durable host before they can be published here again.
 
-![Normal and Breeding Bonanza Buff Settings](https://media.discordapp.net/attachments/282014475094327297/1028748383030095965/unknown.png?width=466&height=466 "Normal and Breeding Bonanza Buff Settings")
-
-Toggle the "event" checkbox when the server is on a Breeding Bonanza weeked, which usually happens every two weeks.
+Toggle the "event" checkbox when the server is on a Breeding Bonanza weekend, which usually happens every two weeks.
