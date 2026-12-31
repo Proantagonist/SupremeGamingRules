@@ -1,0 +1,25 @@
+---
+description: Mods pages list each workshop mod under an H3
+globs: **/mods.md
+alwaysApply: false
+---
+
+# Mods Pages
+
+Start with one H1 and a short subscribe or intro paragraph.
+
+If there is a collection link, use descriptive link text such as `Ark PvE mod collection`.
+
+## Mod entry
+
+```markdown
+## Mods
+
+### [Mod Name](workshop-url)
+
+One or two sentences on what it does.
+```
+
+- Keep descriptions as normal paragraphs. Do not italicize every description.
+- Remove empty spacer lines.
+- Keep load order when the file currently presents one. In `Conan/mods.md`, the H3 order is the load order.

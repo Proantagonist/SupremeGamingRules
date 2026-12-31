@@ -1,0 +1,18 @@
+---
+description: FAQ pages use H2 questions and normal paragraph answers
+globs: **/FAQ.md
+alwaysApply: false
+---
+
+# FAQ Pages
+
+Each question is an H2. Each answer is a normal paragraph.
+
+```markdown
+## Why Did My Ship Disappear?
+
+Grid cleanup is run every hour. Use `!cleanup` in-game to see what all gets cleaned up.
+```
+
+- Keep existing questions and answers. Do not add new FAQs unless asked.
+- Answers are unindented paragraphs. A leading dash plus four spaces renders as a code block.

@@ -1,0 +1,33 @@
+---
+description: Repo-wide Markdown format for Supreme Gaming public pages
+alwaysApply: true
+---
+
+# Markdown Format
+
+This repo is the source of truth for Supreme Gaming public rules, settings, mods, plugins, support, and FAQ pages. Keep the facts. Make every page easy to scan.
+
+## Structure
+
+- Use one H1 per file, then H2 for sections, then H3 for items inside a section. Do not skip levels.
+- Keep titles in title case. Do not wrap a whole heading in bold or ALL CAPS.
+- Do not indent normal paragraphs. Four leading spaces turns text into a code block.
+- Do not use raw HTML unless it is valid. No `<br>`, `<br<`, or spacer lines made of blank emphasis.
+- Use Markdown tables for any setting, timer, or key/value list. Prefer tables over `**Label**: _value_` lines.
+- Wrap every in-game or Discord command in backticks, including arguments: `` `/tlr webhooklink` ``.
+- Link text should describe the destination, such as `Ark PvE mod collection`.
+- Fix typos only when the meaning is obvious.
+- Do not invent settings, rules, or commands. If a value is unclear, leave it and list it in the summary.
+
+## Rules as lists
+
+Do not put headings inside numbered lists.
+
+```markdown
+1. **Do not block player spawns.**
+   - If a player spawn is inside your base, leave an easy and obvious path out.
+```
+
+## After editing
+
+Render each changed file as GitHub-flavored Markdown and confirm there are no accidental code blocks, broken links, or skipped heading levels. The public site at localhost:4200 loads markdown from GitHub `staging`, so local edits will not appear there until they are published.
